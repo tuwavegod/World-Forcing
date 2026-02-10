@@ -1,0 +1,28 @@
+{
+  "data_dir": "/SSD_DISK/users/wangyuang/Spatial-Forcing/openpi-SF-simu/libero",
+  "dataset_names": [
+    "libero_10_no_noops",
+    "libero_goal_no_noops",
+    "libero_spatial_no_noops",
+    "libero_object_no_noops"
+  ],
+  "batch_size": 4,
+  "history_len": 6,
+  "future_len": 5,
+  "action_horizon": 10,
+  "num_steps": 10000,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0,
+  "warmup_steps": 1000,
+  "align_loss_coeff": 1.0,
+  "action_loss_coeff": 1.0,
+  "openpi_checkpoint_path": "/SSD_DISK/users/wangyuang/Spatial-Forcing/openpi-SF-simu/checkpoints/pi05_libero",
+  "ctrl_world_checkpoint_path": "/SSD_DISK/users/wangyuang/Ctrl-World/ckpt/ctrl_world",
+  "checkpoint_dir": "./checkpoints/openpi_ctrlworld_align",
+  "log_dir": "./logs/openpi_ctrlworld_align",
+  "save_interval": 1000,
+  "log_interval": 10,
+  "resume": false,
+  "seed": 42
+}

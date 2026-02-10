@@ -1,0 +1,22 @@
+{
+  "data_dir": "/SSD_DISK/users/wangyuang/Spatial-Forcing/openpi-SF-simu/libero",
+  "batch_size": 4,
+  "num_steps": 10000,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "checkpoint_dir": "./checkpoints/openpi_svd_align_libero",
+  "log_dir": "./logs/openpi_svd_align_libero",
+  "save_interval": 1000,
+  "log_interval": 10,
+  "eval_interval": 500,
+  "history_len": 6,
+  "future_len": 5,
+  "action_horizon": 10,
+  "dataset_names": [
+    "libero_10_no_noops"
+  ],
+  "resume": false,
+  "seed": 42,
+  "grad_clip": 1.0,
+  "warmup_steps": 1000
+}
